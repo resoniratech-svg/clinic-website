@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { X, MessageCircle, Phone } from 'lucide-react'
 
-const WHATSAPP_NUMBER = '918688662767'
+const WHATSAPP_NUMBER = '917036670881'
 
 const TIME_SLOTS = [
   'Morning (10:00 AM - 1:00 PM)',
@@ -157,7 +157,7 @@ export default function AppointmentModal({ open, onClose }) {
                 className="flex w-full items-center justify-center gap-2 rounded-full border border-brand-border px-6 py-2.5 text-sm font-semibold text-brand-blue hover:bg-brand-bg"
               >
                 <Phone size={16} />
-                Or Call +91 86886 62767
+                Or Call +91 70366 70881
               </a>
               <button
                 type="button"
